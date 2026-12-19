@@ -1,0 +1,80 @@
+{
+  "title": "My Neighbor Totoro",
+  "description": "",
+  "tags": [],
+  "sourceFile": "My Neighbor Totoro.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "My Neighbor Totoro.Indonesian.srt",
+      "cues": 687,
+      "default": true
+    },
+    {
+      "id": "indonesian_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesian_forced.vtt",
+      "sourceFile": "My Neighbor Totoro.Indonesian (forced).srt",
+      "cues": 14,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "My Neighbor Totoro.English.srt",
+      "cues": 615,
+      "default": false
+    },
+    {
+      "id": "english_forced",
+      "lang": "en",
+      "label": "English (Forced)",
+      "file": "subs/english_forced.vtt",
+      "sourceFile": "My Neighbor Totoro.English (forced).srt",
+      "cues": 13,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "My Neighbor Totoro.Japanese.srt",
+      "cues": 839,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0096283",
+  "createdAt": "2026-12-19T14:34:49Z",
+  "imdbId": "tt0096283",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    }
+  ]
+}
